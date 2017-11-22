@@ -29,7 +29,7 @@ App ID를 바꾸지 않고 단순 복사하여 새로운 App을 만들면 두개
   "jikji.binder.cdbook." 문자열 뒤에오는 appid 부분을 원하는 문자열로 치환합니다.
 
 ```
-사용할 appid는 반드시 대문자와 공백, 특수문자는 사용할 수 없습니다.
+사용할 appid는 대문자와 공백, 특수문자는 사용할 수 없습니다.
 예) "domain": "jikji.binder.cdbook.appid",
 ```
 
