@@ -31,7 +31,7 @@ App ID를 바꾸지 않고 단순 복사하여 새로운 App을 만들면 두개
 ```
 사용할 appid는 대문자와 공백, 특수문자는 사용할 수 없습니다.
 예) (o) "domain": "jikji.binder.cdbook.appid",
-    (X) "domain": "jikji.binder.cdbook.appID",
+    (x) "domain": "jikji.binder.cdbook.appID",
 ```
 
 ##### `app/js/inject_end.min.js` 파일 수정
