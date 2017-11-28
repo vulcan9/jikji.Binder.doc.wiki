@@ -1,0 +1,1 @@
+launcher.exe 파일과 같은 폴더에 manifest.json을 사용하는 cdbook 배포 버전에 적용되는 내용입니다.
