@@ -2,7 +2,7 @@
 
 App ID를 바꾸지 않고 단순 복사하여 새로운 App을 만들면 두개의 APP은 동시 실행이 되지 않습니다.
 
-#### 1. Jik-ji-Binder_cdbook 폴더를 복사합니다.
+#### 1. Jik-ji-Binder_cdbook_cd_appid 폴더를 복사합니다.
 
 #### 2. 복사된 App의 ID와 새로 지정할 App ID를 다음과 같이 가정하고 다음 3개의 파일을 수정합니다.
 
