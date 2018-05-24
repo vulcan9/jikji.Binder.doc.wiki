@@ -16,8 +16,10 @@
 App이 실행되면 `~user/AppData/Local/` 하위 폴더에 AppName으로된 폴더를 생성합니다.<br>
 이름을 한글로 설정하였다면 한글이름의 폴더가 생성됩니다.
 
-AppName을 수정하였더라도 AppID가 바뀌지 않았다면 바뀌기 전 AppName이 적용되고,<br>
-`~user/AppData/Local/` 하위 폴더에도 새로운 이름의 폴더가 생성되지 않습니다.
-AppID를 바꾸지 않고 새로운 AppName을 적용하려면 
+AppName을 수정하였더라도 AppID가 바뀌지 않았다면 바뀌기 전 AppName이 적용됩니다.<br>
+AppID를 가진 App이 PC에서 최초 실행될때 AppName로 이름이 등록되었기 때문입니다.<br>
+(`~user/AppData/Local/` 하위 폴더에도 새로운 이름의 폴더가 생성되지 않습니다.)<br>
+
+AppID를 바꾸지 않고 새로운 AppName을 적용하려면,
 1. `~user/AppData/Local/` 하위 폴더에서 이전 AppName 폴더를 삭제합니다.
 2. 다시 App을 실행합니다.
