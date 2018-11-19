@@ -12,6 +12,7 @@ Jik-ji-Binder_0.5.9_cdbook_cd_appid
 
 ### x.x.x_cdbook_cd_appid
 - `app-id`가 기본값으로 `appid`로 설정되어진 상태로 배포됨
+- 고정된 `app-id`를 사용하므로 CD에서도 실행 가능함
 - appid를 바꾸지 않으면 아이디간 충돌 문제로 실행이 안되는 경우가 생김
 - `app-id`를 수정하려면 `app-id`가 적용된 파일들을 수동으로 직접 수정해 주어야함
 - 참고 : [Jik ji Binder 새로운 APP ID 지정하기 (xxx_cdbook_cd_appid 버전)](https://github.com/vulcan9/jik-ji-Binder/wiki/Jik%20ji%20Binder%20%EC%83%88%EB%A1%9C%EC%9A%B4%20APP%20ID%20%EC%A7%80%EC%A0%95%ED%95%98%EA%B8%B0%20(xxx_cdbook_cd_appid%20%EB%B2%84%EC%A0%84))
